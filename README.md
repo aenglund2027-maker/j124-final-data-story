@@ -1,4 +1,4 @@
-# San Francisco’s movie image is concentrated in a few familiar neighborhoods
+# San Francisco’s Movie Image is Concentrated in a Few Familiar Neighborhoods
 
 ## Introduction
 
